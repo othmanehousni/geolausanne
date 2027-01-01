@@ -16,7 +16,7 @@ dependencies = [
   "rasterio>=1.4",
   "pyogrio>=0.10",
   "shapely>=2.0",
-  "pyproj>=3.7",
+  "pyproj>=3.7.2",
 ]
 
 [project.optional-dependencies]
