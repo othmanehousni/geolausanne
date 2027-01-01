@@ -14,7 +14,7 @@ dependencies = [
   "scipy>=1.14",
   "numba>=0.61",
   "rasterio>=1.4",
-  "pyogrio>=0.10",
+  "pyogrio>=0.13.0",
   "shapely>=2.0",
   "pyproj>=3.7",
 ]
