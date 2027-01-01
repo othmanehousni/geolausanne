@@ -10,7 +10,7 @@ readme = "README.md"
 license = "MIT"
 requires-python = ">=3.11"
 dependencies = [
-  "numpy>=2.1",
+  "numpy>=2.4.6",
   "scipy>=1.14",
   "numba>=0.61",
   "rasterio>=1.4",
